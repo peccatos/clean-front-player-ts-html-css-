@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minimal Player Demo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="providers" aria-label="Providers">
+      <button id="googleBtn" class="provider-btn" type="button" aria-label="Google"></button>
+      <button id="appleBtn" class="provider-btn" type="button" aria-label="Apple Music"></button>
+    </section>
+
+    <section class="player-card" aria-label="Player">
+      <button id="closeBtn" class="close-btn" type="button" aria-label="Закрыть">×</button>
+
+      <div class="player-meta">
+        <div id="sourceLabel" class="source-label">Apple Music</div>
+        <div id="trackTitle" class="track-title">Название</div>
+      </div>
+
+      <div class="controls">
+        <button id="prevBtn" class="control-btn control-btn--side" type="button" aria-label="Предыдущий">◀</button>
+        <button id="playBtn" class="control-btn control-btn--main" type="button" aria-label="Play/Pause">▶</button>
+        <button id="nextBtn" class="control-btn control-btn--side" type="button" aria-label="Следующий">▶</button>
+      </div>
+
+      <div id="timeLabel" class="time-label">-0:00</div>
+    </section>
+
+    <section class="url-row" aria-label="Track URL">
+      <button id="attachBtn" class="attach-btn" type="button" aria-label="Добавить ссылку"></button>
+      <input
+        id="urlInput"
+        class="url-input"
+        type="text"
+        placeholder="Вставьте ссылку на ваш трек"
+      />
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
